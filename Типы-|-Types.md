@@ -19,7 +19,7 @@ types:
 ```
 
 ## default
-Косметика по умолчанию. Будет выдана и экипирована, если у игрока нет такой косметики этого типа. Должна быть обязательно указана
+Айди косметики по умолчанию. Будет выдана и экипирована, если у игрока нет такой косметики этого типа. Должна быть обязательно указана
 
 ## activator
 Отвечает за то, когда будут исполняться действия (`actions`). Всего возможно 10 типов активаторов:
@@ -92,7 +92,7 @@ types:
 ```
 
 ## default
-Cosmetics by default. It will be given and equipped if the player does not have such cosmetics of this type. It must be specified
+Cosmetics' id by default. It will be given and equipped if the player does not have such cosmetics of this type. It must be specified
 
 ## activator
 Responsible for when the actions (`actions') will be executed. There are 10 possible types of activators:
