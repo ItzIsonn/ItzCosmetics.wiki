@@ -1,3 +1,4 @@
 - [Типы | Types](https://github.com/ItzIsonn/ItzCosmetics/wiki/Типы-%7C-Types)
 - [Редкости | Rarities](https://github.com/ItzIsonn/ItzCosmetics/wiki/Редкости-%7C-Rarities)
 - [Категории | Categories](https://github.com/ItzIsonn/ItzCosmetics/wiki/Категории-%7C-Categories)
+- [Косметика | Cosmetics](https://github.com/ItzIsonn/ItzCosmetics/wiki/Косметика-%7C-Cosmetics)
