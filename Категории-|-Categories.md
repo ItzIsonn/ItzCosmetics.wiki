@@ -9,7 +9,7 @@ categories:
     name: "<#E43A96>Любовь"
 ```
 
-## cost
+## name
 Имя категории, отображаемой у косметики
 
 
@@ -25,5 +25,5 @@ categories:
     name: "<#E43A96>Love"
 ```
 
-## cost
+## name
 The name of the category displayed by cosmetics
