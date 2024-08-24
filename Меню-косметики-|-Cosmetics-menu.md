@@ -169,7 +169,7 @@ Items that will always be displayed in this menu.
 - `PREV_SHOWTYPE` - previous show type
 - `NEXT_SORTTYPE' - next sort type
 - `PREV_SORTTYPE' - previous sort type
-- `CONFIRM` - confirm the purchase only if the [confirmation menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-подверждения-%7C-Confirmation-menu) is enabled
+- `CONFIRM` - confirm the purchase only if the [Confirmation menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-подверждения-%7C-Confirmation-menu) is enabled
 - `CLOSE` - close the menu
 - `MENU:<type>` - opens the menu type `<type>`, 3 options are available: `COSMETICS`, `CONFIRM`, `FILTER`
 - `TYPE:<id>:<action>` - changes the display status of cosmetics by type, where `id` is the id of the type, and `action` is `on`, `off` or `toggle` (the rules below are the same)
