@@ -30,7 +30,7 @@ cosmetics:
         speed: 0.01
 ```
 
-## walk_effect
+## kill_effect
 Тип всей косметики, указанной в этой секции
 
 ## name
@@ -89,7 +89,7 @@ cosmetics:
         speed: 0.01
 ```
 
-## walk_effect
+## kill_effect
 The type of all cosmetics listed in this section
 
 ## name
