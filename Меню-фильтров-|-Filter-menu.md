@@ -1,6 +1,6 @@
 # Русский
 
-Меню фильтров даёт возможность игроку видеть только ту косметику, которая ему нужна. Всю недостающую информацию вы найдете на страницах [Меню косметики](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-косметики-%7C-Cosmetics-menu) и [Поддержка PlaceholderAPI](https://github.com/ItzIsonn/ItzCosmetics/wiki/Поддержка-PlaceholderAPI-%7C-PlaceholderAPI-support)
+Меню фильтров даёт возможность игроку видеть только ту косметику, которая ему нужна. Всю недостающую информацию вы найдете на страницах [Меню косметики](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-косметики-%7C-Cosmetics-menu) и [Поддержка плейсхолдеров](https://github.com/ItzIsonn/ItzCosmetics/wiki/Поддержка-плейсхолдеров-%7C-Placeholders-support)
 
 Рассмотрим классическую конфигурацию:
 ```
@@ -69,7 +69,7 @@ filterMenu:
 
 # English
 
-The filter menu allows the player to see only the cosmetics that he needs. All the missing information can be found on the [Cosmetics Menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-косметики-%7C-Cosmetics-menu) and [PlaceholderAPI support](https://github.com/ItzIsonn/ItzCosmetics/wiki/Поддержка-PlaceholderAPI-%7C-PlaceholderAPI-support) pages 
+The filter menu allows the player to see only the cosmetics that he needs. All the missing information can be found on the [Cosmetics Menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-косметики-%7C-Cosmetics-menu) and [Plaecholders support](https://github.com/ItzIsonn/ItzCosmetics/wiki/Поддержка-плейсхолдеров-%7C-Placeholders-support) pages 
 
 Let's look at the classic configuration:
 ```
