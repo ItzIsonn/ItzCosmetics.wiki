@@ -2,3 +2,4 @@
 - [Редкости | Rarities](https://github.com/ItzIsonn/ItzCosmetics/wiki/Редкости-%7C-Rarities)
 - [Категории | Categories](https://github.com/ItzIsonn/ItzCosmetics/wiki/Категории-%7C-Categories)
 - [Косметика | Cosmetics](https://github.com/ItzIsonn/ItzCosmetics/wiki/Косметика-%7C-Cosmetics)
+- [Меню косметики| Cosmetics menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-косметики-%7C-Cosmetics-menu)
