@@ -72,7 +72,7 @@ filterMenu:
 The filter menu allows the player to see only the cosmetics that he needs. All the missing information can be found on the [Cosmetics Menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-косметики-%7C-Cosmetics-menu) and [PlaceholderAPI support](https://github.com/ItzIsonn/ItzCosmetics/wiki/Поддержка-PlaceholderAPI-%7C-PlaceholderAPI-support) pages 
 
 Let's look at the classic configuration:
-``
+```
 filterMenu:
   title: " » Filters - %page_name%"
   size: 27
