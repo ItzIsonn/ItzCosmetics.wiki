@@ -6,3 +6,4 @@
   - [Меню косметики | Cosmetics menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-косметики-%7C-Cosmetics-menu)
   - [Меню фильтров | Filter menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-фильтров-%7C-Filter-menu)
   - [Меню подтверждения | Confirmation menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-подтверждения-%7C-Confirmation-menu)
+- [Поддержка плейсхолдеров | Placeholders support](https://github.com/ItzIsonn/ItzCosmetics/wiki/Поддержка-плейсхолдеров-%7C-Placeholders-support)
