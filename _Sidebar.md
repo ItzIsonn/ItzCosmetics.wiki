@@ -3,6 +3,6 @@
 - [Категории | Categories](https://github.com/ItzIsonn/ItzCosmetics/wiki/Категории-%7C-Categories)
 - [Косметика | Cosmetics](https://github.com/ItzIsonn/ItzCosmetics/wiki/Косметика-%7C-Cosmetics)
 - Настройка меню | Menu settings
-  - [Меню косметики| Cosmetics menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-косметики-%7C-Cosmetics-menu)
+  - [Меню косметики | Cosmetics menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-косметики-%7C-Cosmetics-menu)
   - [Меню фильтров | Filter menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-фильтров-%7C-Filter-menu)
   - [Меню подтверждения | Confirmation menu](https://github.com/ItzIsonn/ItzCosmetics/wiki/Меню-подтверждения-%7C-Confirmation-menu)
